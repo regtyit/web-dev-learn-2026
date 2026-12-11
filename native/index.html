@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Форма авторизации meow-kotik.su" />
+  <title>Форма авторизации</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+</head>
+
+<body class="page">
+  <header class="header">
+    <img src="./kot.jpg" class="logo mr-16" alt="Логотип meow-kotik.su" />
+    <span>meow-kotik.su login</span>
+  </header>
+
+  <main class="main">
+    <form class="card outline" id="login-form" name="login-form" novalidate>
+      <h2 class="card_header">Sign in</h2>
+
+      <div class="social">
+        <button type="button" id="btn-max" class="btn" data-provider="Макс">
+          Войти через Макс
+        </button>
+        <button type="button" id="btn-hse" class="btn" data-provider="ЛК ВШЭ">
+          Войти через ЛК ВШЭ
+        </button>
+      </div>
+
+      <h4>Использовать пароль</h4>
+
+      <div class="container">
+        <label class="mr-16" for="login">Введите логин</label>
+        <input type="email" id="login" name="login" autocomplete="username" aria-describedby="message"
+          aria-invalid="false" required />
+      </div>
+
+      <div class="container">
+        <label class="mr-16" for="password">Введите пароль</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" aria-describedby="message"
+          aria-invalid="false" required />
+      </div>
+
+      <div class="container">
+        <label class="mr-16" for="save-session">Сохранить сессию</label>
+        <input type="checkbox" id="save-session" name="save-session" />
+      </div>
+
+      <p class="message" id="message" role="alert" aria-live="polite"></p>
+
+      <button type="submit" class="btn" id="submit-btn">Войти</button>
+    </form>
+  </main>
+
+  <footer class="footer">meow-kotik.su — все права защищены котиками</footer>
+</body>
+
+</html>
