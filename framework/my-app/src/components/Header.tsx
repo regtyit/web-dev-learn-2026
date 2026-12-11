@@ -8,7 +8,7 @@ export const Header = ({ children }: { children?: ReactNode }) => {
 
   return (
     <header
-      className="header"
+      id="header"
       onClick={() => {
         if (snowflakes.length) return;
 
