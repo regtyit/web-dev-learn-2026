@@ -5,7 +5,7 @@ interface SocialButtonProps {
 }
 
 export const SocialButton = ({ id, provider, onClick }: SocialButtonProps) => (
-  <button type="button" id={id} className="btn" data-provider={provider} onClick={onClick}>
+  <button type="button" id={id} className="btn" onClick={onClick}>
     Войти через {provider}
   </button>
 );

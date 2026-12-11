@@ -100,7 +100,9 @@ function displaySavedCredentials(prefix = "", store: StorageReader | null = null
 form.addEventListener("submit", handleSubmit);
 
 document.querySelectorAll<HTMLButtonElement>(".social .btn").forEach((button) => {
-  button.addEventListener("click", () => onSocialLogin(button.dataset.provider ?? "соцсеть"));
+  button.addEventListener("click", () =>
+    onSocialLogin(button.textContent?.replace("Войти через ", "").trim() || "соцсеть")
+  );
 });
 
 getElement(".header").addEventListener("click", addSnowflakes);

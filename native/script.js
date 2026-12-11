@@ -91,7 +91,7 @@ form.addEventListener("submit", onSubmit);
 
 document.querySelectorAll(".social .btn").forEach((button) => {
   button.addEventListener("click", () =>
-    onSocialLogin(button.dataset.provider ?? "соцсеть")
+    onSocialLogin(button.textContent?.replace("Войти через ", "").trim() || "соцсеть")
   );
 });
 
